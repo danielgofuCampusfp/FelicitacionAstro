@@ -1,0 +1,22 @@
+---
+const { autor, curso } = Astro.props;
+---
+
+<footer class="pie">
+	<p>{curso}</p>
+</footer>
+
+<style>
+	.pie {
+		text-align: center;
+		background-color: #12263a;
+		color: #cccccc;
+		padding: 1rem;
+		margin-top: 2rem;
+		border-top: 6px solid #1f6f43;
+	}
+
+	.pie p {
+		margin: 0.3rem 0;
+	}
+</style>

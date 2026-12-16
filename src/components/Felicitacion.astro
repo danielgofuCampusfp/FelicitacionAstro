@@ -1,0 +1,48 @@
+---
+const { para, firma } = Astro.props;
+---
+
+<section class="felicitacion">
+	<h2>Para {para}:</h2>
+
+	<p>
+		Este trimestre ha dado para mucho: horas peleándonos con docker, algún
+		"php serve" que parecía que no iba a terminar nunca y más de un error
+		en rojo en la consola que al final era una coma.
+	</p>
+	<p>
+		Ahora toca descansar un poco. Os deseo unas fiestas tranquilas, con
+		mucha comida, la familia cerca.
+	</p>
+	<p class="destacado">¡Feliz Navidad y feliz 2027!</p>
+
+</section>
+
+<style>
+	.felicitacion {
+		background-color: #fffaf0;
+		color: #2b2b2b;
+		border: 3px dashed #c0392b;
+		border-radius: 8px;
+		padding: 1.5rem 2rem;
+		margin: 2rem 0;
+	}
+
+	.felicitacion h2 {
+		color: #1f6f43;
+		margin-top: 0;
+	}
+
+	.destacado {
+		font-family: "Mountains of Christmas", cursive;
+		font-size: 2rem;
+		color: #c0392b;
+		text-align: center;
+	}
+
+	@media (max-width: 600px) {
+		.felicitacion {
+			padding: 1rem;
+		}
+	}
+</style>

@@ -1,0 +1,29 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Cabecera from "../components/Cabecera.astro";
+import Felicitacion from "../components/Felicitacion.astro";
+import PiePagina from "../components/PiePagina.astro";
+import ArbolLuces from "../components/ArbolLuces.jsx";
+---
+
+<BaseLayout titulo="¡Feliz Navidad! | 2º DAW">
+	<Cabecera
+		titulo="¡Feliz Navidad!"
+	/>
+
+	<main class="contenedor">
+		<Felicitacion para="toda la clase de 2º DAW"/>
+
+		<section class="seccion">
+			<h2>Decora el árbol</h2>
+			<p class="instrucciones">
+				Pulsa cada bola para encenderla o apagarla. Si consigues
+				encenderlas todas, se enciende la estrella.
+			</p>
+
+			<ArbolLuces mensaje="¡Ahora sí que es Navidad! 🎄" client:visible />
+		</section>
+	</main>
+
+	<PiePagina curso="Diseño de Interfaces Web · Curso 2026/2027" />
+</BaseLayout>
